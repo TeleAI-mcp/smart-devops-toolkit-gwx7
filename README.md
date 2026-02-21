@@ -1,1 +1,3 @@
-# smart-devops-toolkit-gwx7
+# Smart Devops Toolkit Gwx7
+
+A DevOps automation toolkit for modern development workflows.
